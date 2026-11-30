@@ -1,0 +1,74 @@
+name: Optimize product images
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Normal update, cleanup preview, or confirmed deletion'
+        type: choice
+        options: [sync, cleanup-plan, cleanup-apply]
+        default: sync
+      confirm_delete:
+        description: 'Only for cleanup-apply: delete eligible old DERIVATIVES in this repository'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: beary-cute-image-maintenance
+  cancel-in-progress: false
+jobs:
+  optimize:
+    if: github.event.repository.private == false && github.repository != 'HoneyMinyard/TBC-Images-Dump'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the pinned image encoder
+        run: python -m pip install -r requirements.txt
+      - name: Run automated safety tests
+        run: python -m unittest discover -s tests -v
+      - name: Sync or maintain derivatives
+        id: sync
+        shell: bash
+        env:
+          REQUESTED_MODE: ${{ inputs.mode }}
+          CONFIRM_DELETE: ${{ inputs.confirm_delete }}
+        run: |
+          mode="${REQUESTED_MODE:-sync}"
+          case "$mode" in
+            sync|cleanup-plan) ;;
+            cleanup-apply)
+              if [ "$CONFIRM_DELETE" != "true" ]; then
+                echo '::error::Deletion requires the confirmation checkbox.'
+                exit 1
+              fi
+              ;;
+            *) echo '::error::Unsupported maintenance mode.'; exit 1 ;;
+          esac
+          set +e
+          python sync_images.py --mode "$mode"
+          result=$?
+          set -e
+          echo "exit_code=$result" >> "$GITHUB_OUTPUT"
+      - name: Publish retained successes and aggregate health
+        if: steps.sync.outputs.exit_code == '0' || steps.sync.outputs.exit_code == '2'
+        shell: bash
+        run: |
+          git add -- public control
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='Beary Cute image automation' -c user.email='beary-cute-images@users.noreply.github.com' commit -m 'Maintain optimized product images'
+          git push
+      - name: Report incomplete optimization or safe pause
+        if: always() && steps.sync.outputs.exit_code != '0'
+        run: |
+          echo '::error::Image maintenance needs attention. Review the summary; published successes are retained and original image fallback remains available.'
+          exit 1
