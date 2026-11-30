@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "time": "2026-11-30T07:08:41.110835+00:00",
+  "referencedImages": 243,
+  "attempted": 48,
+  "generated": 48,
+  "unchanged": 0,
+  "failed": 0,
+  "deferred": 0,
+  "retired": 0,
+  "restored": 0,
+  "warnings": [],
+  "failureSourceIds": [],
+  "activeEntries": 48,
+  "retiredEntries": 0,
+  "imageFiles": 144,
+  "publicBytes": 103038747,
+  "gitHistoryBytes": 62852,
+  "generatedBytes": 102969002,
+  "quarantinedFiles": 0,
+  "cleanupAllowed": true
+}
