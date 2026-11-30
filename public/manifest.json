@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T07:08:41.110835+00:00",
+  "generatedAt": "2026-11-30T20:20:24.768481+00:00",
   "images": {
     "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/2%20Piece%20Set/PM-2PS-Blue-18-24M%2BDetails.png": {
       "sourceSha256": "02f019da692c6e6cdbd8a333d9294ac1984f5436a542dc49a5f056592cb52b00",
@@ -1440,6 +1440,1446 @@
         "images/e003d942d956c2885a93c1121ad2eccff0542612878f05548c2e76db8f553225-320-lossless.webp": "146a8c676a83d4ec6316411a0828d2bd757949b9cf7cea10a2ad1f40bc998642",
         "images/e003d942d956c2885a93c1121ad2eccff0542612878f05548c2e76db8f553225-640-lossless.webp": "9c1b99932f96a1830afc553f5b74b590a871d980983de89182bd51ba7b65ca34",
         "images/e003d942d956c2885a93c1121ad2eccff0542612878f05548c2e76db8f553225-1280-lossless.webp": "0a87896b9fbe278578bb4f5b071b3eb710f24d09ded1464a3d7c565e5646524a"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Black-6T%2BDetails.png": {
+      "sourceSha256": "02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-320-lossless.webp",
+        "640": "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-640-lossless.webp",
+        "1280": "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-320-lossless.webp": "9994616affd5650c4d08b109a1d7f375fcabfcca55a8885331401e6f0ddd5671",
+        "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-640-lossless.webp": "9ad52e0cf1f3c6b6732fced74a5395b7b188cb4374c2a902ba4ad579d27ceb64",
+        "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-1280-lossless.webp": "1e6b36b237d1c7984adc317ffcadef7d214f27afd858241839ec4efe925da0db"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Black-6T%2BOpening.png": {
+      "sourceSha256": "feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-320-lossless.webp",
+        "640": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-640-lossless.webp",
+        "1280": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-320-lossless.webp": "4539acae3fecc2344bc3d4f42d29da89e4960b0096eb6d9da530061c9acce276",
+        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-640-lossless.webp": "edbd87570f6939b0ab4105575070984d357cb42f243a38b5b025084ef285d2bd",
+        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-1280-lossless.webp": "ff86ad8eafc9719788fb18ff65446eb9242fff4ae47a779f2c4a1b55b8b37530"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Black-6T.png": {
+      "sourceSha256": "af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-320-lossless.webp",
+        "640": "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-640-lossless.webp",
+        "1280": "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-320-lossless.webp": "5725121c2f6b1475ab34a48863040634c26baa32adbd460aa4b778ec94477ccd",
+        "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-640-lossless.webp": "9da32f15cafb3b888a19d33df151bcd6b1d3daaa3bfa9defdd6997b4cc5857f8",
+        "images/af9516dc50f6f10096ca0d0a37a3756fe8e76533c8d5ca82d558466910b8dbe8-1280-lossless.webp": "8ed3f0358a08bbb0bcf1baa5248fefcdfb06c1b45910250465133c4b919138df"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Light%20Brown-9-10T%2BOpening.png": {
+      "sourceSha256": "b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-320-lossless.webp",
+        "640": "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-640-lossless.webp",
+        "1280": "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-320-lossless.webp": "dacb8bd67a46202b4a7d9aa9d74a03839b02bcdfc216e4241a1b01d5a7b68668",
+        "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-640-lossless.webp": "bed7db572290ef8795b8bec402e2d0b49c2cc63e0f96a8e613472358f9c08da1",
+        "images/b07f6c054bf918becf03506c09e53e34ab09413f2080e8471dfe92dfc6c9937a-1280-lossless.webp": "56370c45b95872c092960e96c357fb6cf5b21dc58530634a7dba7e9a30386383"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Light%20Brown-9-10T.png": {
+      "sourceSha256": "252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-320-lossless.webp",
+        "640": "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-640-lossless.webp",
+        "1280": "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-320-lossless.webp": "72801c2390642bdcad0bc69a5ba5bf296cafd293c43d254092e6afb7a906d2fa",
+        "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-640-lossless.webp": "a5cafd14e0ea420b4700c061c1d155780a65dc0a166650eb85a3d0de84b034a9",
+        "images/252444f8bed1a4f2135ab05f2cce676877688f3620e8d69011bf22ce69dcd061-1280-lossless.webp": "d68ad4b5c0760fc9bfec2c8c527bc4b7be2ab963fa10e2a54ff45141d49ba11a"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Multicolored-8T%2BDetails.png": {
+      "sourceSha256": "74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-320-lossless.webp",
+        "640": "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-640-lossless.webp",
+        "1280": "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-320-lossless.webp": "b63360cf76961b1c45add038a0fc189326446df6c241a7eef7f5b639ffe48cd0",
+        "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-640-lossless.webp": "e73812a57f3c94fec4b89e2c2ada83bfdcbcda649aeebe5de93424fa4e6f4764",
+        "images/74c0473f6b6b0daa589a3ddbb4992f0794a6f47e71581581e48b5cfe40933288-1280-lossless.webp": "0deaac26bbfda0dc5d66c42f442bfa7a09c08260a156495c9c9329b1a7d28cca"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Multicolored-8T%2BOpening.png": {
+      "sourceSha256": "4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-320-lossless.webp",
+        "640": "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-640-lossless.webp",
+        "1280": "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-320-lossless.webp": "b6ac7a758d01cbc85bae4d0f8d22845e8679d71a493c6cc48875197bd9e02586",
+        "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-640-lossless.webp": "c6a04500e43849147bcead90d78cabf90c2436823ce673c0b0b859fab855f3f4",
+        "images/4af8c7a40b58114a65a72045ad28c4d8539cf19dbe7fe61ff0a95a799976a4dd-1280-lossless.webp": "876c9a0967ec6dcd921a84ec99e4794ba4ce564bd90fd01a5ee2ee220c9d7c97"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Multicolored-8T.png": {
+      "sourceSha256": "1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-320-lossless.webp",
+        "640": "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-640-lossless.webp",
+        "1280": "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-320-lossless.webp": "f81ff332c3eb19a3578d2d84bd8dbe417d58a69485008389e8d6a494f1a4fb9b",
+        "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-640-lossless.webp": "64bb93fb6f05d046f4a2ecc16e86dac86dc01cd87b7c3c90dcdd849253d18bd8",
+        "images/1b39b148e70094a0b27899a5c829d8c92a06c95de8f5b6cc2e8390cb36e3447e-1280-lossless.webp": "4eb47f1cdd0f587318b0afb6ea275a00410309e5aaf53219ac28bb6ba860f939"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Pastel%20yellow-2T%2BDetails.png": {
+      "sourceSha256": "aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-320-lossless.webp",
+        "640": "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-640-lossless.webp",
+        "1280": "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-320-lossless.webp": "8b0cf901f92f6dae46a07bc4e33491aa909465fd55c9f27688fc4ce0ccdcceab",
+        "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-640-lossless.webp": "7066208db647514fb6f90dcbea842e3917ca21e6237c5bb2977b4cc8d5ed35e5",
+        "images/aa846d5555e57cd4902536911e3e56b9df7bad485be05854524127063b163649-1280-lossless.webp": "dc94e3f34cf57b8e93568365bd6ab1204fb3c5edf87c166ea7c04ab3bb1c99d0"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Pastel%20yellow-2T%2BOpening.png": {
+      "sourceSha256": "73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-320-lossless.webp",
+        "640": "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-640-lossless.webp",
+        "1280": "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-320-lossless.webp": "d014845efd6c7c7e456cbfe10970d96b08c941bd2e466427f32cf59060bdd6b4",
+        "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-640-lossless.webp": "281f0395f124610b2af2a0d2906d46e1eef6f563b073dcfb8a0b93db730c733c",
+        "images/73c60ad2f3a4e2b9400b72e9b0c168685a495ab5de3ebd312ea3cc7aac25e1fd-1280-lossless.webp": "6919175acec441a18b986a30d92b0b10a9ac06dbdad4f95bd5aad20277cf599f"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Pastel%20yellow-2T.png": {
+      "sourceSha256": "5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-320-lossless.webp",
+        "640": "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-640-lossless.webp",
+        "1280": "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-320-lossless.webp": "a6b1f5ed6606682c6e394415914c715b9f4e1258ce565f9edbda028831ea7c75",
+        "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-640-lossless.webp": "e90abea370054a98e078ce7e14c0692a125aa3c2a2acbeca2e58f9e020ffddee",
+        "images/5d0e67582f71b043b8b324af2ee1491da1a5c797344df15649bf6cef72c1ad4a-1280-lossless.webp": "fc62f1b32442db1ae1cde2e5270c44b505dcbda39d8ab59e5e92005c1be3f302"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Powder%20Blue-5T%2BDetails.png": {
+      "sourceSha256": "b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-320-lossless.webp",
+        "640": "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-640-lossless.webp",
+        "1280": "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-320-lossless.webp": "bdcc34ba3cf85fca507575c85b92a4bc6c03e495e0bc7d672a5861d1458d01fa",
+        "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-640-lossless.webp": "f3f253da0bfa71ee4c6556205b30b7c265306986eba7e8b2e285faa3a5cd289f",
+        "images/b36a54d46c491ec20ec5fc6becb3fd20246bfc5d6fae4599c5c0092a8df478c2-1280-lossless.webp": "9d9b9378aebbb2d72b16cae595854d3740361b67fd8037bf8996daa4523845aa"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Powder%20Blue-5T%2BOpening.png": {
+      "sourceSha256": "e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-320-lossless.webp",
+        "640": "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-640-lossless.webp",
+        "1280": "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-320-lossless.webp": "3f04f123688cc6b1b117eb938377e3e3282258ba4c482010b1a5ec2174517c5f",
+        "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-640-lossless.webp": "bd29626a485ac09a0b138dd62c25ad6e9115f05d48a85dd2e806d9135c80d09d",
+        "images/e0141fb0683fff8f7f7e29d3edaded3e3116529dc7732cc1dc08bcd73a0b41fd-1280-lossless.webp": "d1699667cd246d6d42029f830bd00a049d9a19e892a79af5d74e2b76b231bbd4"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Powder%20Blue-5T.png": {
+      "sourceSha256": "2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-320-lossless.webp",
+        "640": "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-640-lossless.webp",
+        "1280": "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-320-lossless.webp": "27e77a3457e7f8816aaef388cece3c2efca15cc5b6cb9a0dde204b4b88c10cc2",
+        "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-640-lossless.webp": "a77d3ae54bf4de103e203be93b668c1645e645a6c03ec479179e75d4ea4cd08c",
+        "images/2a831235b2f1a35554295f590e434a2dc8b33c515d74db8f616ff5c44a28a956-1280-lossless.webp": "8d2e374dad79e76f2f169b4175c3c08a470660559c8f046e05f41285e460dcfb"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Soft%20Blue-6T%2BDetails.png": {
+      "sourceSha256": "918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-320-lossless.webp",
+        "640": "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-640-lossless.webp",
+        "1280": "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-320-lossless.webp": "e99b92a9ab2ca2429fd4af9820af96f4abda0cf0ab141f2c0ee93cc85bc2e04c",
+        "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-640-lossless.webp": "ccdb3a7275643756fc909ce58c1143d2e2c3aac35aea9fd4bd942ae4f64e764b",
+        "images/918b870fe252a9ba90f2bd7f3cd18a5f3e7dcfd51877ddd369143d146f2769c1-1280-lossless.webp": "50c733f8f192b1388976e1a578fd4b27ba6e3a413d03fde69f8725b05aec4b77"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Soft%20Blue-6T%2BOpening.png": {
+      "sourceSha256": "2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-320-lossless.webp",
+        "640": "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-640-lossless.webp",
+        "1280": "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-320-lossless.webp": "7b6458463e31ccb99d882e4c1d10c97ef02c92356190dec504998224a11e2241",
+        "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-640-lossless.webp": "7ce6ebdeb1082decbaa540ab65c64c4af8296fbdb7824e1137cd9bd8d2f8f636",
+        "images/2d31b727258c4e83012e03dea59d7607a27762d8b43ca93c0bc9a3767d0cf279-1280-lossless.webp": "5de7335bda600cb42db091e49bf3749353a517a4d15ede75ecbdf3f83659cd4b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Soft%20Blue-6T.png": {
+      "sourceSha256": "c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-320-lossless.webp",
+        "640": "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-640-lossless.webp",
+        "1280": "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-320-lossless.webp": "932a040779f32646f6f67c1b78a89b670c1d03d0181d1892d2efe3c57d5ffc8d",
+        "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-640-lossless.webp": "fd65bdca72b5a2bb6978279c5017ad6fb4feacee645176540cf926185cad333b",
+        "images/c81bbc8ca89cec8b6ca721b04d5c38cef0b9f832dd5ed5b31f2197a401c4ac56-1280-lossless.webp": "0eba020fcd58ee7e5b36a17d54dec7b7532f953ee55b984a6b5a58e43be3daf9"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/LC-PS-White%20Green-8-9T%20Regular%20Fit%2BDetails.png": {
+      "sourceSha256": "7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-320-lossless.webp",
+        "640": "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-640-lossless.webp",
+        "1280": "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-320-lossless.webp": "5c094292ff4bed0846db0e1a2554c13318b762bff637000e0cb46bbc5b13c35a",
+        "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-640-lossless.webp": "780416b6c839eee3baae3269b0cb680fc0a582635413d1c954fcc33e6133f2b8",
+        "images/7ddd773d75852aa8999353a102f6d531288d9ad362cc91c12794c66426de27d7-1280-lossless.webp": "9fdb78a32c064f185bebda7089c0835c597790e3ae6059c61c252378ecad3bda"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/LC-PS-White%20Green-8-9T%20Regular%20Fit%2BSleeve.png": {
+      "sourceSha256": "e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-320-lossless.webp",
+        "640": "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-640-lossless.webp",
+        "1280": "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-320-lossless.webp": "14980011307e501b44e059ed9e1a6c8baddce8125048b7aa2fc691da215e69e7",
+        "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-640-lossless.webp": "25e4e5091fa3ee48ffce1418f23db95fefe94bad5f665ce62b0021f681433b59",
+        "images/e757fc4c03b9512900726e68459e6e2f14d8de23e11defc1dff650ae03c774d0-1280-lossless.webp": "bbb8c9085d9e14fe6ac66bae117eb89d99dda1c9ed2ee592ef96400c4ec3d3e7"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/LC-PS-White%20Green-8-9T%20Regular%20Fit.png": {
+      "sourceSha256": "f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-320-lossless.webp",
+        "640": "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-640-lossless.webp",
+        "1280": "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-320-lossless.webp": "df83a5e74d532a8d96e661b6814579b594bacebbeb570347a11d792b216e7f88",
+        "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-640-lossless.webp": "bc1e3e7f0c9c9bf3183d51df37a56c4ea93a295244a0d1e29c94af99957ed4af",
+        "images/f47dc8b13d5d424c4c088c58967ef4413eeeea0582d6315d11649357801ff386-1280-lossless.webp": "fc0eafe72232c4636991e101f762736232c56f82f0122d7802413dbbc7ca76cd"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/NX-PS-Light%20Brown-5-6T%2BDetails.png": {
+      "sourceSha256": "c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-320-lossless.webp",
+        "640": "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-640-lossless.webp",
+        "1280": "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-320-lossless.webp": "f3df331293b092169e9839a1a108d36486fa9af263cf771a92fc9c06cb5f7392",
+        "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-640-lossless.webp": "d3faa455bbe900652aa54f8b8ff583a7c4e2588bd6bbbe0e282252bbf64f6157",
+        "images/c4332ac9eaf56d84b7b6a3fc6f97d533d3005c38c45ee6200ac3227270d56404-1280-lossless.webp": "0814c67958d6893cc8b98b0adc7a73f89fc78ab4de973e4532774403af9017c3"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/NX-PS-Light%20Brown-5-6T%2BSleeve.png": {
+      "sourceSha256": "686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-320-lossless.webp",
+        "640": "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-640-lossless.webp",
+        "1280": "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-320-lossless.webp": "a58280df314122696db160162b9c2ac56d3a9cc53a4e2bab2a52e6c10dc0cc11",
+        "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-640-lossless.webp": "350663cc58d8689706dcaf84836e3c6d8481191587ad123b54b215f77c6e1aa4",
+        "images/686a030c84bf5cd7376ea979306732eb45bda79ec2d56add5c2effe1e418cb0c-1280-lossless.webp": "477ee1baa06df818082f6635ed32962ca873e88b04f8f7ff2afd5d3bacc9f833"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/NX-PS-Light%20Brown-5-6T.png": {
+      "sourceSha256": "3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-320-lossless.webp",
+        "640": "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-640-lossless.webp",
+        "1280": "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-320-lossless.webp": "406dd818cac46e93b87628fb79c7e6c2353d355a06a9ad28df2664c2f6e2fbb1",
+        "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-640-lossless.webp": "60d22ec59fb1e74f979d1c508bd88b8783f96a0978bd1bfa6b9d9318ca88ae2c",
+        "images/3128bdc8b52a6af1d3365c8155754546258601beb271df331c7b963484b1acd6-1280-lossless.webp": "dbf518ac761b622d78f46592fb449af6dc7069247bf8d4fc14251c82f6b13202"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Blue-10T%2BDetails.png": {
+      "sourceSha256": "338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-320-lossless.webp",
+        "640": "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-640-lossless.webp",
+        "1280": "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-320-lossless.webp": "3c6afc38a5b616555ea72cb60b4406f3b35df352a2422ada1a9e0f513e72073d",
+        "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-640-lossless.webp": "473d65ee2bc73350f110ef8c1ad6a111e309123c97b813524f9d311ca3112575",
+        "images/338e87d2a9d180a22f7487c81a5a3633bfaaba7bcb716e2c3f110d46a3a08504-1280-lossless.webp": "9fda4f8d5b5066c24da0496cd05d59af908abba6cabc241d6d89bae255c2f2d2"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Blue-10T%2BSleeve.png": {
+      "sourceSha256": "acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-320-lossless.webp",
+        "640": "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-640-lossless.webp",
+        "1280": "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-320-lossless.webp": "aeefb853af9a584367dbe583a1a88852f5401516fa719900456799c064827567",
+        "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-640-lossless.webp": "01c1c4a90e6038071df618103e2c3f79a628812e930c75a81c720f120881e67e",
+        "images/acb6f25afba34b212f93481712d6db01cf35e48b7e0d01165226d32a1eb3859a-1280-lossless.webp": "1d50bdb3a0cdfcd0cbe152ab893d02fbdbd2bf22821ce2fb3e202c3f8c2d49cb"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Blue-10T.png": {
+      "sourceSha256": "49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-320-lossless.webp",
+        "640": "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-640-lossless.webp",
+        "1280": "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-320-lossless.webp": "7f5fa8d0bb4f2ac1c4b3131cb01fc540b1779ac72fc919feb46d0945b8d2b4b9",
+        "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-640-lossless.webp": "1dd97e1b4136b95343486177cb9e1f1b230d6ddf2fefe69bf78430aadfb7480f",
+        "images/49084972f8ef57e6c8a923c4cdbe88c4d188636a9e0a840c6e1d6cd19e45dc8f-1280-lossless.webp": "967736d650fc36a7c85d326d3f26068c1bf081e9215fdf556de369c571a6fb16"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Dark-6T%2BDetails.png": {
+      "sourceSha256": "2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-320-lossless.webp",
+        "640": "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-640-lossless.webp",
+        "1280": "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-320-lossless.webp": "9c8c0daba8c39baa6f7301cb8b42defa80bfb4f13d838c9386936889140fd1fc",
+        "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-640-lossless.webp": "80355744ebdde56651a12f6ac0178dfdabdd733c809e1c25e7a98ddd91ee1d9c",
+        "images/2468c43d218a77d0e10103caed747c28befd8a199afe2a7e6dcaacf37c4b2763-1280-lossless.webp": "b44c9670792d4f1152e777f6f1ce5fcce7200bbdb1c6c80c59216da8d83daa1e"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Dark-6T%2BSleeve.png": {
+      "sourceSha256": "713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-320-lossless.webp",
+        "640": "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-640-lossless.webp",
+        "1280": "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-320-lossless.webp": "893f2398005401556e7670cc5bb4608f4430cb237dfcbbc4581850aa67cec2c7",
+        "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-640-lossless.webp": "052b9ec18c750557dba2bb2a563ba3baa4a9c3f5ec1d3abe52bdcaf1c7647263",
+        "images/713691acc606e2bf2fb13b2e982e362e6952c0f3fc64dfe32e70347de47f2fc0-1280-lossless.webp": "b536955d2406ca36e9eb9691641a35c2d8c5262d880162af0a293377fff38cf6"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-White%20Dark-6T.png": {
+      "sourceSha256": "8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-320-lossless.webp",
+        "640": "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-640-lossless.webp",
+        "1280": "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-320-lossless.webp": "8998c987ff650699d8251522eb2b388f7f8c3d24e70dea27c720c9666a27d760",
+        "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-640-lossless.webp": "a3acc2f42c9e01596766fdd3a23d8d0ed84eb4f6eef63ab79c6f6acebb9dda3c",
+        "images/8cb23397383e709469dd617a0fee9e72148d5da68d209fa82987450d9d1e0e7e-1280-lossless.webp": "061bfdce79bed910bb931abe5891f9dfed44547baf96eb2bd7959e15f1f65965"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-Yellow-12T%2BDetails.png": {
+      "sourceSha256": "fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-320-lossless.webp",
+        "640": "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-640-lossless.webp",
+        "1280": "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-320-lossless.webp": "50f42eb6f4a84cda7bb31a05d8f7203f3690600e4d652a9b141cdfc12b5ff231",
+        "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-640-lossless.webp": "2092d8277270e2cc8b09ecbd8e1966fa085448b3cb1b8012e80adc8929912639",
+        "images/fa8ef21f39e8ba2c154200e22a3440da55b254facef9c2ce3e0f44f44c1facb3-1280-lossless.webp": "d1225e9d9ef3f4c2e3432b196ca3629f820925e5a76bb26aa3110758f206e174"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-Yellow-12T%2BSleeve.png": {
+      "sourceSha256": "ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-320-lossless.webp",
+        "640": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-640-lossless.webp",
+        "1280": "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-320-lossless.webp": "0be4c2bb2679f5adc863aadf970824fef915ad970253634b496634fef476b5b1",
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-640-lossless.webp": "9bca0e4e46261e954df0031866260ee05f3bd089921cfee4d9d0ea0d5ec68884",
+        "images/ef9110c60bcafd0b9a1e21af2bf56b1c0b9dbaf3f5b136005ec5e0801109798c-1280-lossless.webp": "911f2dd3f78f9c690e24cd4ca063184c31227c2a6625b47530cdbee5c0ff2e0f"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/TH-PS-Yellow-12T.png": {
+      "sourceSha256": "f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-320-lossless.webp",
+        "640": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-640-lossless.webp",
+        "1280": "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-320-lossless.webp": "61e20512a1ec975ac842d3b0ee065d8a1d43e8b426a41786bfa380d25fdb8065",
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-640-lossless.webp": "576ae64e99b2aed0f24bd5ea28e6fbc147407a89483b4a4f1d877c67101cdc64",
+        "images/f415c2171372924a3f68c5328a6151fe32ea90edf6b579bc707fc525c0413563-1280-lossless.webp": "c616d0c6a1399d57ffcf95cffce64aab99d3c13c237509dc1f03a1d9d71c99fd"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T%2BDetails.png": {
+      "sourceSha256": "35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-320-lossless.webp",
+        "640": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-640-lossless.webp",
+        "1280": "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-320-lossless.webp": "46227fbf6fcdacb9af54407e7e885c37fa463c2fdfaedd2cb241b38cad24ea07",
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-640-lossless.webp": "dae76e0a390b3acb491f772cc645b0ce896fb5be6116d48e496b9669997ef654",
+        "images/35ba6f771cf3e64dd8533dbdbae3eba6c63640f7d6b62b84d6f4b6612fab21b9-1280-lossless.webp": "fe8e9f090f1636318588527edd93127b1d3c59acfeb0bc40a0f1a27546bbf13b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T%2BSleeve.png": {
+      "sourceSha256": "9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa",
+      "width": 1122,
+      "height": 1402,
+      "sizes": {
+        "320": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-320-lossless.webp",
+        "640": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-640-lossless.webp",
+        "1280": "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 256,
+          "height": 320
+        },
+        "640": {
+          "width": 512,
+          "height": 640
+        },
+        "1280": {
+          "width": 1024,
+          "height": 1280
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-320-lossless.webp": "4de569a21d6128763a7e756c3bb334a43807a30221dfb219457b6751db1f9193",
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-640-lossless.webp": "b72f82d1cede5931b1859cc599f8a2aed4124ca1b7e618a94c7b9807db6e2135",
+        "images/9ccd6447f18ad4a063a628e786bfc7c88e5a8b7f402c7f761ef5c667a2b43cfa-1280-lossless.webp": "a39ea8aea1a827f09d59cc7ff58803cb57b74ff5d6a3a4bb09bc2b8733ffb68e"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Polo%20Shirt/US-PS-Bright%20yellow-14-16T.png": {
+      "sourceSha256": "2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-320-lossless.webp",
+        "640": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-640-lossless.webp",
+        "1280": "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-320-lossless.webp": "1839ea85b805e21040376b08ce7c501e601a1a8e029c8c54af08512dc80b596c",
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-640-lossless.webp": "825afe47a90af3852fd65c249b9c18fd50e4cb6a25dafa17f93383b4a414e17b",
+        "images/2263169a4ce035b9bab0660fde6f27eccb413035e2fe61137fdb34ea625816c1-1280-lossless.webp": "7f75c238b222a2ac32e0a2a2a263db864634c0545de3a73c7cda43c3944aa9e5"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Khaki-6-9M%2BDetails.png": {
+      "sourceSha256": "f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-320-lossless.webp",
+        "640": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-640-lossless.webp",
+        "1280": "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-320-lossless.webp": "7fe3c6df70cd4d632ea2fa5bebb59209c835918beee14430293e7b110991f387",
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-640-lossless.webp": "4e207eb901a2e4c8a04fde3e9d75fa85c20378721d15e1864832449e40963eff",
+        "images/f6497b59ce8fccc10cdde8f7e62fccc53ebd5952fca2cb29af91f3e971b34762-1280-lossless.webp": "5f4b788e21d5b646ff3ecb3f5d838b9548792df9fbc3d06bc7e7d5002bde1904"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Khaki-6-9M.png": {
+      "sourceSha256": "eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-320-lossless.webp",
+        "640": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-640-lossless.webp",
+        "1280": "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-320-lossless.webp": "a3f90cdb7bcf68d64a9cdcbd0381827139b5ce7d916169d6888a749685a80914",
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-640-lossless.webp": "bb1b9e63ad5d5ff828015c8be6c1e32c5561e98514f9f9f59a4924a08840ec5f",
+        "images/eb53eed84de3ad1bd054c537414864228fb7105e2b2f9d35b2012a8d4941d89c-1280-lossless.webp": "a1845dd89afea57fbc237a9e2a1519601ec3ee90ad7b46a4c5c5d7971b53f170"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Nude-6-9M%2BDetails.png": {
+      "sourceSha256": "7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-320-lossless.webp",
+        "640": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-640-lossless.webp",
+        "1280": "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-320-lossless.webp": "d967a6ca14867bd49a35dddccff12345a5d090b9c3a2bedff040119ac84d9a4e",
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-640-lossless.webp": "53d17ac978bf97bf0798d8575635e7013d69858add797163d22c6b6bcc26e5df",
+        "images/7bea26eebb2ac51e510465de710ea1dfb7f51139b6818eb5ffdea94ae70b1f49-1280-lossless.webp": "9244c6c49ddaa8ce2f582925dbb78156bba4e2506605d3aa16859049cef6d553"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CK-SH-Nude-6-9M.png": {
+      "sourceSha256": "1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-320-lossless.webp",
+        "640": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-640-lossless.webp",
+        "1280": "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-320-lossless.webp": "58fd87d282fa24bd5413bf219216aa1de0033b31e72291cc18927b1caf899a25",
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-640-lossless.webp": "5de99328f05f6146ff1aee016f124f614d763c1ee548ab7582629c5062b8a798",
+        "images/1b6e115412aa7bf082e86c3feac7c002b448fdf3f4dc7cd433eace7c1ecbdc05-1280-lossless.webp": "07a7ef85e2ec75d838957e3d2adfaf6153324c1bd4f8cb1abe3d7e10eebb3a03"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T%2BDetails.png": {
+      "sourceSha256": "46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-320-lossless.webp",
+        "640": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-640-lossless.webp",
+        "1280": "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-320-lossless.webp": "8d42b40121a2f84f6f53097a112b8fee83590b4599dcc55d18a9c716c370a46f",
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-640-lossless.webp": "b8b134cbafa871415160536a20aaa76cdc6d5ad6cde7ceed64e029894c698178",
+        "images/46976e6dc05b9146ed0e7b3016818bd84dbf453e8c42007e3e49acb1876f3384-1280-lossless.webp": "0727736acd2239483ca836f34f2f732847d12f5a6de93cb253dcd4acff490594"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T%2BPocket.png": {
+      "sourceSha256": "626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-320-lossless.webp",
+        "640": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-640-lossless.webp",
+        "1280": "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-320-lossless.webp": "8534333c7d7a38507f067f3d7c8d1613e82dda3ad3d2b7e8bc2dbac5b2760834",
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-640-lossless.webp": "712d0788f8b0021eb16551310279af1f74e4b702f182a5ea8d257f532e5de889",
+        "images/626dad44186787f915daf3be6de80ef48146c688a1cf3c2dab18aca1db0c8a3a-1280-lossless.webp": "0760f0a6fb5428f6146361e74700ce7b92eb710e53df07eb3bae18ff8c1d45b3"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/CP-SH-Khaki-4T.png": {
+      "sourceSha256": "dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-320-lossless.webp",
+        "640": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-640-lossless.webp",
+        "1280": "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-320-lossless.webp": "c2d621c80e43cf861de11174c61b572eb43bb929dfc85a6f34b729d16ed00b69",
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-640-lossless.webp": "8373f50fc351ed69fa27c558a8a9f741d37f585077779e68c992ea1056a00ad4",
+        "images/dd31181aa82d1228096e8b8fb34618a472a1f51b4f8ffb4b91daf5c3fc2dc514-1280-lossless.webp": "f418f76390cdce8942e3ab9f4bb01bcca3ea0cb32b2b1334d74cfb224a829135"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M%2BDetails.png": {
+      "sourceSha256": "352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-320-lossless.webp",
+        "640": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-640-lossless.webp",
+        "1280": "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-320-lossless.webp": "6691edb58d06f999872a1d8dba0430e57d8c91e9d3aa175dc8b9c504dd39b119",
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-640-lossless.webp": "098d05a2c132eaad99f215c49ab59ad152cee733761f3f2a5930eefb602e553d",
+        "images/352b91668a9d17658d922b098b51d7cd1933711e041ece8ae7ee6ad33cb7fa5a-1280-lossless.webp": "780184a292b59f9e39de0aa4a037c0fc7289f9a7eecdc6ead8ead775a75526f1"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M%2BPocket.png": {
+      "sourceSha256": "cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-320-lossless.webp",
+        "640": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-640-lossless.webp",
+        "1280": "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-320-lossless.webp": "5cbcd8ed8eb9541b46d2afaf6a90f030458795eaed4688c9dc5a2ec3f0f86db0",
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-640-lossless.webp": "741cf07c22069f63122b8c4bfbc32930264627179a4f4c33b59ce3759a70ede1",
+        "images/cbd3058d5e37d4b785cdcc6a2144586eb305c9715b2394e46293ed29715ac407-1280-lossless.webp": "58f5b677cceba11e951ef90ffa58acae952bb99dcaafd005638fd692c269b040"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Blue%20Violet-12-8M.png": {
+      "sourceSha256": "af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-320-lossless.webp",
+        "640": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-640-lossless.webp",
+        "1280": "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-320-lossless.webp": "e0446f37eb7396871e987189ed13d9724ff110cc74cc1f765f45e88faa8db440",
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-640-lossless.webp": "20bce9791c43da6f9568014a94fd9f310f7e9066d6a8adb65d5efbf828d6869b",
+        "images/af4833e856e02977a98ee959e0aa38f80239b77ba8f4a6e4687af68cb84ed9df-1280-lossless.webp": "205a7f5aeb88ca5af342b05d97058270f4a2e5cc163348779e743db994fda7cd"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M%2BDetails.png": {
+      "sourceSha256": "ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-320-lossless.webp",
+        "640": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-640-lossless.webp",
+        "1280": "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-320-lossless.webp": "834b80e7757f78c2233eb5fd8aa284a8086d1fa6ff7a27a96756290ec03a8dcb",
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-640-lossless.webp": "595726e400a79bfdbdbea1bb1a535b4c8e4a789f4af2042da60d6f65739d4863",
+        "images/ea1f1a25110ae156b5813d28e98c5df996da6f48217d1dbb0a922278e4692b24-1280-lossless.webp": "f3cb938178b8ea6d5fec9847d70fc1bb504f6407261dc894a0907bf9ce261e18"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M%2BPocket.png": {
+      "sourceSha256": "a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-320-lossless.webp",
+        "640": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-640-lossless.webp",
+        "1280": "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-320-lossless.webp": "333de33fe6836816cab911c40893057c224a828bff789a55e3cefd43b62b962d",
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-640-lossless.webp": "04ecd49c6032b184e5e00c4f356aa21877f41f1e2e8e4b274b19c7fd9dec9806",
+        "images/a4824230e95228dc7bd144d18ebb9002ab25c0fdd768ef2a4f6e30a6afe10998-1280-lossless.webp": "07651ca49209da698ed2e0dbc49df62d609cbef0d63a3a59945a58d2f0f7eb91"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Shorts/GP-SH-Dark%20Blue-18-24M.png": {
+      "sourceSha256": "1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-320-lossless.webp",
+        "640": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-640-lossless.webp",
+        "1280": "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-320-lossless.webp": "395e92b8556dca4c91585ea5bf975450470d1c54017a4d62a5d6f92197873b02",
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-640-lossless.webp": "610edfd0b70bd8695da8daf4529df37ce3e7d1907f01d9c9ed1b9ca60abfc5e0",
+        "images/1fad339b7fd838b736806839fb325a06da29ec8270ce5fb3518e2bd987f6a3ef-1280-lossless.webp": "4a9a1a190165a658102bb2ae80258666ce48a8a72bdda7b73f3fe006a5e9539c"
       }
     }
   }
