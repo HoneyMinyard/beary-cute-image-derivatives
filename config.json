@@ -1,0 +1,20 @@
+{
+  "catalogue_url": "https://thebearycuteph.pages.dev/api/catalog",
+  "catalogue_hosts": [
+    "thebearycuteph.pages.dev"
+  ],
+  "max_sources_per_run": 48,
+  "max_download_attempts": 3,
+  "recheck_hours": 24,
+  "retire_after_days": 30,
+  "retire_after_successful_scans": 3,
+  "delete_grace_days": 30,
+  "max_catalogue_drop_fraction": 0.5,
+  "max_run_generated_bytes": 134217728,
+  "storage_warning_bytes": 629145600,
+  "storage_stop_bytes": 786432000,
+  "git_history_warning_bytes": 734003200,
+  "git_history_stop_bytes": 943718400,
+  "max_derivative_files": 5000,
+  "max_run_seconds": 900
+}

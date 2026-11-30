@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+exports/
+*.zip
+*catalogue-snapshot*
+*catalog-snapshot*
+.env
+.env.*
+*.pem
