@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "time": "2026-12-02T08:03:45.585451+00:00",
-  "referencedImages": 243,
+  "time": "2026-12-03T10:20:23.531705+00:00",
+  "referencedImages": 249,
   "attempted": 48,
   "generated": 48,
   "unchanged": 0,
@@ -11,12 +11,12 @@
   "restored": 0,
   "warnings": [],
   "failureSourceIds": [],
-  "activeEntries": 192,
+  "activeEntries": 240,
   "retiredEntries": 0,
-  "imageFiles": 576,
-  "publicBytes": 407640042,
-  "gitHistoryBytes": 311882969,
-  "generatedBytes": 95723710,
+  "imageFiles": 720,
+  "publicBytes": 509429586,
+  "gitHistoryBytes": 407554860,
+  "generatedBytes": 101720030,
   "quarantinedFiles": 0,
   "cleanupAllowed": true
 }
