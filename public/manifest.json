@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T17:05:27.545592+00:00",
+  "generatedAt": "2026-12-10T11:20:54.387525+00:00",
   "images": {
     "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/2%20Piece%20Set/PM-2PS-Blue-18-24M%2BDetails.png": {
       "sourceSha256": "02f019da692c6e6cdbd8a333d9294ac1984f5436a542dc49a5f056592cb52b00",
@@ -7830,6 +7830,36 @@
         "images/8cfb496c907a64e0d871608b33f32526b63f9d1bc8eaa83c4c7b7fb5c9c2dfc5-320-lossless.webp": "e4668121724dfa8df32b42e9efe1c1ef65b979bd88fb12ffdab2889bbe190c18",
         "images/8cfb496c907a64e0d871608b33f32526b63f9d1bc8eaa83c4c7b7fb5c9c2dfc5-640-lossless.webp": "4941d350468934caa902d53365dbc00699390d532dff767c993d54a1a7934ddd",
         "images/8cfb496c907a64e0d871608b33f32526b63f9d1bc8eaa83c4c7b7fb5c9c2dfc5-1280-lossless.webp": "a6159f6d5048aada63830116ec38d3c3ce46582f6745288c8f861d2ea1aa446b"
+      }
+    },
+    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Dress/PM-DR-Black%20Stripes-XL.png": {
+      "sourceSha256": "5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1",
+      "width": 1254,
+      "height": 1254,
+      "sizes": {
+        "320": "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-320-lossless.webp",
+        "640": "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-640-lossless.webp",
+        "1280": "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-1280-lossless.webp"
+      },
+      "dimensions": {
+        "320": {
+          "width": 320,
+          "height": 320
+        },
+        "640": {
+          "width": 640,
+          "height": 640
+        },
+        "1280": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "encoding": "lossless",
+      "derivativeSha256": {
+        "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-320-lossless.webp": "3000e1e616c1d6a6a474bbd8461847fdd8535ff234a074b48398ed69c43c1044",
+        "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-640-lossless.webp": "cb7fb02f27538d2b82312e7471e85944dbafaa10c2fecf3b47cec025829f545e",
+        "images/5982a73da1952895acfdc7a3f0aefdb4bbd7be693cf522485e444dd2c90cd8b1-1280-lossless.webp": "17bd3c6abe1a11ed4dfe380ee18bff1123c51f261261a73d5d4fd22ad1d958f9"
       }
     }
   }
