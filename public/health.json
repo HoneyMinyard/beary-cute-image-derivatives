@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "time": "2026-12-27T18:56:06.186897+00:00",
+  "time": "2026-12-27T22:56:49.096698+00:00",
   "referencedImages": 261,
   "attempted": 48,
   "generated": 0,
@@ -14,8 +14,8 @@
   "activeEntries": 262,
   "retiredEntries": 0,
   "imageFiles": 789,
-  "publicBytes": 553933994,
-  "gitHistoryBytes": 553890737,
+  "publicBytes": 553933731,
+  "gitHistoryBytes": 553893097,
   "generatedBytes": 0,
   "quarantinedFiles": 3,
   "cleanupAllowed": true
