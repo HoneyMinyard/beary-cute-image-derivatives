@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T11:20:54.387525+00:00",
+  "generatedAt": "2026-12-31T16:29:29.929503+00:00",
   "images": {
     "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/2%20Piece%20Set/PM-2PS-Blue-18-24M%2BDetails.png": {
       "sourceSha256": "02f019da692c6e6cdbd8a333d9294ac1984f5436a542dc49a5f056592cb52b00",
@@ -1470,36 +1470,6 @@
         "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-320-lossless.webp": "9994616affd5650c4d08b109a1d7f375fcabfcca55a8885331401e6f0ddd5671",
         "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-640-lossless.webp": "9ad52e0cf1f3c6b6732fced74a5395b7b188cb4374c2a902ba4ad579d27ceb64",
         "images/02cebc04a33578a81300e1a61fa59abb5cd37590cb546028a9a5f0463faa8e9d-1280-lossless.webp": "1e6b36b237d1c7984adc317ffcadef7d214f27afd858241839ec4efe925da0db"
-      }
-    },
-    "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Black-6T%2BOpening.png": {
-      "sourceSha256": "feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930",
-      "width": 1254,
-      "height": 1254,
-      "sizes": {
-        "320": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-320-lossless.webp",
-        "640": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-640-lossless.webp",
-        "1280": "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-1280-lossless.webp"
-      },
-      "dimensions": {
-        "320": {
-          "width": 320,
-          "height": 320
-        },
-        "640": {
-          "width": 640,
-          "height": 640
-        },
-        "1280": {
-          "width": 1254,
-          "height": 1254
-        }
-      },
-      "encoding": "lossless",
-      "derivativeSha256": {
-        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-320-lossless.webp": "4539acae3fecc2344bc3d4f42d29da89e4960b0096eb6d9da530061c9acce276",
-        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-640-lossless.webp": "edbd87570f6939b0ab4105575070984d357cb42f243a38b5b025084ef285d2bd",
-        "images/feedfccaca0a45fc89d2664da2e91c78aedcb18449aa0bc51a24eb581020f930-1280-lossless.webp": "ff86ad8eafc9719788fb18ff65446eb9242fff4ae47a779f2c4a1b55b8b37530"
       }
     },
     "https://raw.githubusercontent.com/HoneyMinyard/TBC-Images-Dump/refs/heads/main/Leggings/CO-LG-Black-6T.png": {
